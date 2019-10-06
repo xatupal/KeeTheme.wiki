@@ -14,7 +14,7 @@ if left blank like `BackColor = ` the color will default to transparent.
  * `BorderStyle = FixedSingle` Displays a thin line on the border
  * `BorderStyle = Fixed3D` Displays a thicker line on the border
 #### \<FlatStyle>:
-**Unknown at the moment, perhaps the Dev would fill this out**
+
  * `FlatStyle =` 
  * `FlatStyle = Flat`
  * `FlatStyle = Popup`
@@ -67,7 +67,7 @@ Now lets go into the details of each item one at a time.<br>
     <tr>
         <td>Name = &lt;string></td>
         <td>This names your theme so when you click `Tools` in the top the name of your theme is displayed in the list</td>
-        <td><img src="images\ThemeName.png" width="200"></td>
+        <td><img src="images/ThemeName.png" width="200"></td>
     </tr>
 </table>
 
@@ -84,12 +84,12 @@ Your variables go here. None are required for the plugin to work properly.
     <tr>
         <td>ControlNormalColor = &lt;color></td>
         <td>The default color of the groups list. <em>When unlocked</em></td>
-        <td><img src="images\Other_ControlNormalColor.png" width="200"></td>
+        <td><img src="images/Other_ControlNormalColor.png" width="200"></td>
     </tr>
     <tr>
         <td>ControlDisabledColor = &lt;color></td>
         <td>The default color of the groups list.<em>When locked</em></td>
-        <td><img src="images\Other_ControlDisabledColor.png" width="200"></td>
+        <td><img src="images/Other_ControlDisabledColor.png" width="200"></td>
     </tr>
 </table>
 
@@ -103,12 +103,12 @@ Your variables go here. None are required for the plugin to work properly.
     <tr>
         <td>BackColor = &lt;color></td>
         <td>The default color of the majority of backgrounds.</td>
-        <td><img src="images\BackColor.png" width="200"></td>
+        <td><img src="images/BackColor.png" width="200"></td>
     </tr>
     <tr>
         <td>ForeColor = &lt;color></td>
         <td>The default color of the majority of text.</td>
-        <td><img src="images\ForeColor.png" width="200"></td>
+        <td><img src="images/ForeColor.png" width="200"></td>
     </tr>
 </table>
 
@@ -122,12 +122,12 @@ Your variables go here. None are required for the plugin to work properly.
     <tr>
         <td>BackColor = &lt;color></td>
         <td>The default color of the majority of backgrounds thats included in a form.</td>
-        <td><img src="images\BackColor.png" width="200"></td>
+        <td><img src="images/BackColor.png" width="200"></td>
     </tr>
     <tr>
         <td>ForeColor = &lt;color></td>
         <td>The default color of the majority of text thats included in a form.</td>
-        <td><img src="images\ForeColor.png" width="200"></td>
+        <td><img src="images/ForeColor.png" width="200"></td>
     </tr>
 </table>
 
@@ -151,12 +151,12 @@ Your variables go here. None are required for the plugin to work properly.
     <tr>
         <td>BorderColor = &lt;color></td>
         <td>The border color of buttons if their <em>FlatStyle</em> is set to <em>Flat</em>. Otherwise Un-Used</td>
-        <td><img src="images\FlatButtons.png" width="200"></td>
+        <td><img src="images/FlatButtons.png" width="200"></td>
     </tr>
     <tr>
         <td>FlatStyle = &lt;FlatStyle></td>
         <td>The style of buttons. <strong>Note:</strong> Styles may appear different depending on your OS.</td>
-        <td><img src="images\ButtonStyles.png" width="200"></td>
+        <td><img src="images/ButtonStyles.png" width="200"></td>
     </tr>
 </table>
 
@@ -170,17 +170,17 @@ Your variables go here. None are required for the plugin to work properly.
     <tr>
         <td>BackColor = &lt;color></td>
         <td>The background color of the TreeView that lists all your groups.</td>
-        <td><img src="images\TreeView_BackColor.png" width="200"></td>
+        <td><img src="images/TreeView_BackColor.png" width="200"></td>
     </tr>
     <tr>
         <td>ForeColor = &lt;color></td>
         <td>The text color of the TreeView that lists all your groups.</td>
-        <td><img src="images\TreeView_ForeColor.png" width="200"></td>
+        <td><img src="images/TreeView_ForeColor.png" width="200"></td>
     </tr>
     <tr>
         <td>SelectionColor = &lt;color></td>
         <td>The text color of the selected group in your TreeView.</td>
-        <td><img src="images\TreeView_SelectionColor.png" width="200"></td>
+        <td><img src="images/TreeView_SelectionColor.png" width="200"></td>
     </tr>
     <tr>
         <td>BorderColor = &lt;color></td>
@@ -214,12 +214,12 @@ Your variables go here. None are required for the plugin to work properly.
     <tr>
         <td>SelectionColor = &lt;color></td>
         <td>The text color of the RichTextBox and the Notes form in the Edit Entry</td>
-        <td><img src="images\RichTextBox_SelectionColor.png" width="200"></td>
+        <td><img src="images/RichTextBox_SelectionColor.png" width="200"></td>
     </tr>
     <tr>
         <td>BorderStyle = &lt&lt;BorderStyle></td>
         <td>The style of the border in the RichTextBox</td>
-        <td><img src="images\RichTextBox_BorderStyle.png"  width="200"></td>
+        <td><img src="images/RichTextBox_BorderStyle.png"  width="200"></td>
     </tr>
 </table>
 
@@ -243,7 +243,7 @@ Your variables go here. None are required for the plugin to work properly.
     <tr>
         <td>LinkColor = &lt;color></td>
         <td>The default color of the majority of any link thats built into KeePass.</td>
-        <td><img src="images\LinkLabel_LinkColor.png" width="200"></td>
+        <td><img src="images/LinkLabel_LinkColor.png" width="200"></td>
     </tr>
 </table>
 
@@ -257,7 +257,7 @@ Your variables go here. None are required for the plugin to work properly.
     <tr>
         <td>BackColor = &lt;color></td>
         <td>The background color of the list of your entrees.<br><br><strong>NOTE:</strong>If you don't set both <em>OddRowColor</em> and <em>EvenRowColor</em> to a color, but you do set <em>BackColor</em>; KeeTheme defaults both to black (visible in image)</td>
-        <td><img src="images\ListView_BackColor.png" width="200"></td>
+        <td><img src="images/ListView_BackColor.png" width="200"></td>
     </tr>
     <tr>
         <td>ForeColor = &lt;color></td>
@@ -267,47 +267,47 @@ Your variables go here. None are required for the plugin to work properly.
     <tr>
         <td>BorderStyle = &lt;BorderStyle></td>
         <td>The style of the border of the box surrounding the List of your entrees.</td>
-        <td><img src="images\ListView_BorderStyle.png" width="200"></td>
+        <td><img src="images/ListView_BorderStyle.png" width="200"></td>
     </tr>
     <tr>
         <td>OddRowColor = &lt;color></td>
         <td>The background color of every <strong>odd</strong> row.<br><br><strong>NOTE:</strong> The row counting algorithm starts at 0 so the first row counts as <em>even</em>.</td>
-        <td><img src="images\ListView_OddRowColor.png" width="200"></td>
+        <td><img src="images/ListView_OddRowColor.png" width="200"></td>
     </tr>
     <tr>
         <td>EvenRowColor = &lt;color></td>
         <td>The background color of every <strong>even</strong> row.<br><br><strong>NOTE:</strong> The row counting algorithm starts at 0 so the first row counts as <em>even</em>.</td>
-        <td><img src="images\ListView_EvenRowColor.png" width="200"></td>
+        <td><img src="images/ListView_EvenRowColor.png" width="200"></td>
     </tr>
     <tr>
         <td>ColumnBorderColor = &lt;color></td>
         <td>The color of the line dividing each column.</td>
-        <td><img src="images\ListView_HeaderColumnColor.png" width="200"></td>
+        <td><img src="images/ListView_HeaderColumnColor.png" width="200"></td>
     </tr>
     <tr>
         <td>HeaderBackColor = &lt;color></td>
         <td>The background color of the headers of each column.</td>
-        <td><img src="images\ListView_HeaderBackColor.png" width="200"></td>
+        <td><img src="images/ListView_HeaderBackColor.png" width="200"></td>
     </tr>
     <tr>
         <td>HeaderForeColor = &lt;color></td>
         <td>The text color of the headers of each column.</td>
-        <td><img src="images\ListView_HeaderForeColor.png" width="200"></td>
+        <td><img src="images/ListView_HeaderForeColor.png" width="200"></td>
     </tr>
     <tr>
         <td>HeaderColumnBorderColor = &lt;color></td>
         <td>The border color of the headers of each column.</td>
-        <td><img src="images\ListView_HeaderColumnBorderColor.png" width="200"></td>
+        <td><img src="images/ListView_HeaderColumnBorderColor.png" width="200"></td>
     </tr>
     <tr>
         <td>BackgroundImageAlignment = &lt;BackgroundImageAlignment></td>
         <td>Determines where the image(if supplied) is aligned to.</td>
-        <td><img src="images\ListView_BackgroundImageAlignment.png" width="200"></td>
+        <td><img src="images/ListView_BackgroundImageAlignment.png" width="200"></td>
     </tr>
     <tr>
         <td>BackgroundImage = &lt;BackgroundImage></td>
         <td>Places a image behind all the your entrees.</td>
-        <td><img src="images\ListView_BackgroundImage.png" width="200"></td>
+        <td><img src="images/ListView_BackgroundImage.png" width="200"></td>
     </tr>
     <tr>
         <td>GroupForeColor = &lt;color></td>
@@ -336,7 +336,7 @@ Your variables go here. None are required for the plugin to work properly.
     <tr>
         <td>BackColor = &lt;color></td>
         <td>The background color of the <em>Repeat</em> password form.(<em>when passwords match</em>)</td>
-        <td><img src="images\SecureTextBox_BackColor.png" width="200"></td>
+        <td><img src="images/SecureTextBox_BackColor.png" width="200"></td>
     </tr>
     <tr>
         <td>ForeColor = &lt;color></td>
@@ -355,17 +355,17 @@ Your variables go here. None are required for the plugin to work properly.
     <tr>
         <td>BackColor = &lt;color></td>
         <td>The background color of the Toolbars and the Footer.</td>
-        <td><img src="images\MenuItem_BackColor.png" width="200"></td>
+        <td><img src="images/MenuItem_BackColor.png" width="200"></td>
     </tr>
     <tr>
         <td>ForeColor = &lt;color></td>
         <td>The text color of the Toolbars and the Footer.</td>
-        <td><img src="images\MenuItem_ForeColor.png" width="200"></td>
+        <td><img src="images/MenuItem_ForeColor.png" width="200"></td>
     </tr>
     <tr>
         <td>HighlightColor = &lt;color></td>
         <td>The background color of the highlighted toolbar.</td>
-        <td><img src="images\MenuItem_HighlightColor.png" width="200"></td>
+        <td><img src="images/MenuItem_HighlightColor.png" width="200"></td>
     </tr>
 </table>
 
@@ -384,7 +384,7 @@ Your variables go here. None are required for the plugin to work properly.
     <tr>
         <td>ButtonSelectedHighlightBorder = &lt;color></td>
         <td>The border color of the Search bar when you hover over it.</td>
-        <td><img src="images\ToolStrip_ButtonSelectedHighlightBorder.png" width="200"></td>
+        <td><img src="images/ToolStrip_ButtonSelectedHighlightBorder.png" width="200"></td>
     </tr>
     <tr>
         <td>ButtonPressedHighlight = &lt;color></td>
@@ -409,7 +409,7 @@ Your variables go here. None are required for the plugin to work properly.
     <tr>
         <td>ButtonPressedBorder = &lt;color></td>
         <td>The border color of a ToolBar's button when you press it.</td>
-        <td><img src="images\ToolStrip_ButtonPressedBorder.png" width="200"></td>
+        <td><img src="images/ToolStrip_ButtonPressedBorder.png" width="200"></td>
     </tr>
     <tr>
         <td>ButtonSelectedBorder = &lt;color></td>
@@ -428,24 +428,24 @@ Your variables go here. None are required for the plugin to work properly.
             ButtonSelectedGradientMiddle = &lt;color><br>
             ButtonSelectedGradientEnd = &lt;color></td>
         <td>Colors a toolbar's button using a gradient between the 3 colors, when your cursor hovers over one.<br><br><strong>NOTE:</strong> The item <em>ButtonSelectedGradientMiddle</em> is Un-Used at the moment.</td>
-        <td><img src="images\ToolStrip_ButtonSelectedGradient.png" width="200"></td>
+        <td><img src="images/ToolStrip_ButtonSelectedGradient.png" width="200"></td>
     </tr>
     <tr>
         <td>ButtonPressedGradientBegin = &lt;color><br>
             ButtonPressedGradientMiddle = &lt;color><br>
             ButtonPressedGradientEnd = &lt;color></td>
         <td>Colors a toolbar's button using a gradient between the 3 colors, when your cursor presses one.<br><br><strong>NOTE:</strong> The item <em>ButtonPressedGradientMiddle</em> is Un-Used at the moment.</td>
-        <td><img src="images\ToolStrip_ButtonPressedGradient.png" width="200"></td>
+        <td><img src="images/ToolStrip_ButtonPressedGradient.png" width="200"></td>
     </tr>
     <tr>
         <td>CheckBackground</td>
         <td>The background color for any check boxes in the toolbar and their options.</td>
-        <td><img src="images\ToolStrip_CheckBackground.png" width="200"></td>
+        <td><img src="images/ToolStrip_CheckBackground.png" width="200"></td>
     </tr>
     <tr>
         <td>CheckSelectedBackground</td>
         <td>The background color for any check boxes in the toolbar and their options.</td>
-        <td><img src="images\ToolStrip_CheckSelectedBackground.png" width="200"></td>
+        <td><img src="images/ToolStrip_CheckSelectedBackground.png" width="200"></td>
     </tr>
     <tr>
         <td>CheckPressedBackground</td>
@@ -455,14 +455,14 @@ Your variables go here. None are required for the plugin to work properly.
     <tr>
         <td>GripDark</td>
         <td>The color of the line of dots on the left of the toolbar.</td>
-        <td><img src="images\ToolStrip_GripDark.png" width="200"></td>
+        <td><img src="images/ToolStrip_GripDark.png" width="200"></td>
     </tr>
     <tr>
         <td>ImageMarginGradientBegin = &lt;color><br>
         ImageMarginGradientMiddle = &lt;color><br>
         ImageMarginGradientEnd = &lt;color></td>
         <td>Colors the spacing when inside a options list of a button.</td>
-        <td><img src="images\ToolStrip_ImageMarginGradient.png" width="200"></td>
+        <td><img src="images/ToolStrip_ImageMarginGradient.png" width="200"></td>
     </tr>
     <tr>
         <td>ImageMarginRevealedGradientBegin = &lt;color><br>
@@ -480,30 +480,30 @@ Your variables go here. None are required for the plugin to work properly.
     <tr>
         <td>MenuItemSelected = &lt;color></td>
         <td>The color of an item in a option list while your cursor hovers over it.</td>
-        <td><img src="images\ToolStrip_MenuItemSelected.png" width="200"></td>
+        <td><img src="images/ToolStrip_MenuItemSelected.png" width="200"></td>
     </tr>
     <tr>
         <td>MenuItemBorder = &lt;color></td>
         <td>The border color of an item in a option list when hovered.</td>
-        <td><img src="images\ToolStrip_MenuItemBorder.png" width="200"></td>
+        <td><img src="images/ToolStrip_MenuItemBorder.png" width="200"></td>
     </tr>
     <tr>
         <td>MenuBorder = &lt;color></td>
         <td>The border color of the option's list</td>
-        <td><img src="images\ToolStrip_MenuBorder.png" width="200"></td>
+        <td><img src="images/ToolStrip_MenuBorder.png" width="200"></td>
     </tr>
     <tr>
         <td>MenuItemSelectedGradientBegin = &lt;color><br>
         MenuItemSelectedGradientEnd = &lt;color></td>
         <td>A gradient background color of an option button when hovered.</td>
-        <td><img src="images\ToolStrip_MenuItemSelectedGradient.png" width="200"></td>
+        <td><img src="images/ToolStrip_MenuItemSelectedGradient.png" width="200"></td>
     </tr>
     <tr>
         <td>MenuItemPressedGradientBegin = &lt;color><br>
         MenuItemPressedGradientMiddle = &lt;color><br>
         MenuItemPressedGradientEnd = &lt;color></td>
         <td>A gradient background color of an option button when clicked.<br><br><strong>NOTE:</strong> The item <em>MenuItemPressedGradientMiddle</em> is Un-Used at the moment.</td>
-        <td><img src="images\ToolStrip_MenuItemPressedGradient.png" width="200"></td>
+        <td><img src="images/ToolStrip_MenuItemPressedGradient.png" width="200"></td>
     </tr>
     <tr>
         <td>RaftingContainerGradientBegin = &lt;color><br>
@@ -515,7 +515,7 @@ Your variables go here. None are required for the plugin to work properly.
         <td>SeparatorDark = &lt;color><br>
         SeparatorLight = &lt;color></td>
         <td>The line colors of the separators in the toolbar.</td>
-        <td><img src="images\ToolStrip_Separator.png" width="200"></td>
+        <td><img src="images/ToolStrip_Separator.png" width="200"></td>
     </tr>
     <tr>
         <td>SeparatorDark = &lt;color><br>
@@ -526,19 +526,19 @@ Your variables go here. None are required for the plugin to work properly.
     <tr>
         <td>ToolStripBorder = &lt;color></td>
         <td>The border color of the toolbar.</td>
-        <td><img src="images\ToolStrip_Border.png" width="200"></td>
+        <td><img src="images/ToolStrip_Border.png" width="200"></td>
     </tr>
     <tr>
         <td>ToolStripDropDownBackground = &lt;color></td>
         <td>The border color of the dropdown menu of a toolbar's option.</td>
-        <td><img src="images\ToolStrip_DropDownBackground.png" width="200"></td>
+        <td><img src="images/ToolStrip_DropDownBackground.png" width="200"></td>
     </tr>
     <tr>
         <td>ToolStripGradientBegin = &lt;color><br>
         ToolStripGradientMiddle = &lt;color><br>
         ToolStripGradientEnd = &lt;color></td>
         <td>A gradient of colors to make the background color of the toolbar.</td>
-        <td><img src="images\ToolStrip_Gradient.png" width="200"></td>
+        <td><img src="images/ToolStrip_Gradient.png" width="200"></td>
     </tr>
     <tr>
         <td>ToolStripContentPanelGradientBegin = &lt;color><br>
@@ -557,7 +557,7 @@ Your variables go here. None are required for the plugin to work properly.
         OverflowButtonGradientMiddle = &lt;color><br>
         OverflowButtonGradientEnd = &lt;color></td>
         <td>A gradient of colors to make the background color of the overflow button.</td>
-        <td><img src="images\ToolStrip_OverflowButtonGradient.png" width="200"></td>
+        <td><img src="images/ToolStrip_OverflowButtonGradient.png" width="200"></td>
     </tr>
 </table>
 
