@@ -6,7 +6,7 @@ KeeTheme supports the 3 main color formats
 - **Shortened Hex** used like `Item = #F00`. Equivalent to the color red.
 if left blank like `BackColor = ` the color will default to transparent.
 ## Enums
- The following items will ***only*** work if left empty of supplied with one of thier subsequent enums.
+ The following items will ***only*** work if left empty or supplied with one of their subsequent enums.
  
 #### \<BorderStyle>:
  * `BorderStyle =` Uses the default value which is either it's parent's value or the `Fixed3D` value.
